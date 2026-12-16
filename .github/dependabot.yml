@@ -1,0 +1,13 @@
+version: 2
+updates:
+  # Keep the commit SHAs that workflow actions are pinned to up to date.
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    groups:
+      github-actions:
+        patterns:
+          - "*"
+    commit-message:
+      prefix: "ci"
